@@ -441,25 +441,25 @@
     greeting.hidden = false;
     document.documentElement.classList.add('greeting-open');
     if (snow) snow.style.zIndex = 90;               // snow falls over the card too
-    const card = $('.g-card', greeting);
-    gsap.from(card, { autoAlpha: 0, y: 40, scale: 0.94, duration: 1, ease: 'power3.out', delay: 0.15 });
-    gsap.from($$('.g-card > *', greeting), { autoAlpha: 0, y: 18, stagger: 0.1, duration: 0.8, ease: 'power3.out', delay: 0.35 });
+    // The card's entrance and exit are CSS transitions with a timer, not GSAP: they must finish
+    // even on a phone that drops frames, or the visitor would be stuck behind the card.
+    requestAnimationFrame(() => greeting.classList.add('in'));
     $('.g-open', greeting).focus({ preventScroll: true });
 
+    let closing = false;
     const close = withMusic => {
+      if (closing) return;
+      closing = true;
       try { sessionStorage.setItem('alma-xmas-2027', '1'); } catch (e) {}
       if (withMusic) musicOn();
-      gsap.timeline({
-        onComplete: () => {
-          greeting.hidden = true;
-          document.documentElement.classList.remove('greeting-open');
-          if (snow) snow.style.zIndex = '';
-          // restart the 15s clip from the top now that the visitor is looking at it
-          if (typeof clip !== 'undefined' && clip && typeof seek === 'function') seek(0, true);
-        },
-      })
-        .to(card, { scale: 1.06, autoAlpha: 0, duration: 0.6, ease: 'power2.in' })
-        .to(greeting, { autoAlpha: 0, duration: 0.5 }, '-=0.2');
+      greeting.classList.add('closing');           // fades out (CSS), stops catching taps at once
+      setTimeout(() => {
+        greeting.hidden = true;
+        document.documentElement.classList.remove('greeting-open');
+        if (snow) snow.style.zIndex = '';
+        // restart the 15s clip from the top now that the visitor is looking at it
+        if (typeof clip !== 'undefined' && clip && typeof seek === 'function') seek(0, true);
+      }, 750);
     };
     $('.g-open', greeting).addEventListener('click', () => close(true));
     $('.g-skip', greeting).addEventListener('click', () => close(false));

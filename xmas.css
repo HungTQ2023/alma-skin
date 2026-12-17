@@ -140,6 +140,17 @@ button.btn-line { background: transparent; }    /* <button> keeps the UA's light
     rgba(3,12,13,.96);
 }
 .greeting[hidden] { display: none; }
+/* entrance / exit run as CSS transitions (compositor), independent of the JS frame rate */
+.greeting { transition: opacity .7s ease; }
+.greeting.closing { opacity: 0; pointer-events: none; }
+.g-card { opacity: 0; transform: translateY(40px) scale(.94); transition: opacity 1s cubic-bezier(.22,.9,.25,1) .15s, transform 1s cubic-bezier(.22,.9,.25,1) .15s; }
+.greeting.in .g-card { opacity: 1; transform: none; }
+.greeting.closing .g-card { opacity: 0; transform: scale(1.06); transition-duration: .55s; transition-delay: 0s; transition-timing-function: ease-in; }
+.g-card > * { opacity: 0; transform: translateY(18px); transition: opacity .8s ease, transform .8s cubic-bezier(.22,.9,.25,1); }
+.greeting.in .g-card > * { opacity: 1; transform: none; }
+.g-card > :nth-child(1) { transition-delay: .35s; } .g-card > :nth-child(2) { transition-delay: .45s; }
+.g-card > :nth-child(3) { transition-delay: .55s; } .g-card > :nth-child(4) { transition-delay: .65s; }
+.g-card > :nth-child(5) { transition-delay: .75s; }
 .g-card {
   position: relative; width: min(30rem, 100%); padding: clamp(2rem, 6vw, 3rem) clamp(1.4rem, 5vw, 2.6rem);
   text-align: center; border: 1px solid rgba(212,175,55,.6); border-radius: 6px;
@@ -189,4 +200,6 @@ html.greeting-open, html.greeting-open body { overflow: hidden; }
 @media (prefers-reduced-motion: reduce) {
   .tb-greet, .year > span:first-child, .year .roll span, .g-year { animation: none; }
   .music-toggle.on::before, .music-toggle .mt-bars i { animation: none; }
+  .greeting, .g-card, .g-card > * { transition: none !important; }
+  .g-card, .g-card > * { opacity: 1; transform: none; }
 }
