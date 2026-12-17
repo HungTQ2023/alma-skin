@@ -1,0 +1,388 @@
+﻿<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alma Skin Beauty Clinic | Clip giới thiệu 15 giây</title>
+<meta name="description" content="Alma Skin – Nơi làn da được yêu thương và nâng niu. Chăm sóc da, điều trị da công nghệ cao, tiêm thẩm mỹ tại Gò Vấp, TP.HCM.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Montserrat:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="xmas.css">
+<!-- GSAP 3.15 (vendored, free incl. all plugins) -->
+<script src="vendor/gsap/gsap.min.js" defer></script>
+<script src="vendor/gsap/ScrollTrigger.min.js" defer></script>
+<script src="vendor/gsap/SplitText.min.js" defer></script>
+<script src="vendor/gsap/DrawSVGPlugin.min.js" defer></script>
+<!-- three.js r186 gold 3D monogram (bundled from src/logo3d.js) -->
+<script src="vendor/logo3d.bundle.js" defer></script>
+<script src="clip.js" defer></script>
+<!-- Mùa lễ hội (Giáng Sinh / 2027): xmas.css + xmas.js + các khối HTML ghi "MÙA LỄ HỘI" / "GIÁNG SINH" -->
+<script src="xmas.js" defer></script>
+</head>
+<body>
+<div class="scroll-progress" aria-hidden="true"><span></span></div>
+
+<!-- ============ THANH ĐỊA CHỈ (trên cùng) ============ -->
+<div class="topbar" role="region" aria-label="Địa chỉ Alma Skin">
+  <a class="tb-addr" href="https://maps.app.goo.gl/ymWLeQFJ99hnB5oy5" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5Z"/></svg>
+    <span><b>Alma Skin</b> · 70 Đường Số 2, KDC Cityland Garden Hills, P.5, Gò Vấp, TP.HCM</span>
+  </a>
+  <p class="tb-greet" aria-hidden="true">✦ Giáng Sinh an lành · Chào đón 2027 ✦</p>
+  <a class="tb-phone" href="tel:+84797943076">Hotline 0797 943 076</a>
+</div>
+
+<header class="nav">
+  <a class="brand" href="#top" aria-label="Alma Skin – về đầu trang">
+    <span class="crest" aria-hidden="true">A</span>
+    <span class="brand-text">ALMA SKIN<small>Beauty Clinic</small></span>
+  </a>
+  <nav aria-label="Điều hướng chính">
+    <a href="#about">Giới thiệu</a>
+    <a href="#services">Dịch vụ</a>
+    <a href="#process">Quy trình</a>
+    <a href="#doctors">Bác sĩ</a>
+    <a href="#contact">Liên hệ</a>
+  </nav>
+  <a class="btn btn-gold nav-cta" href="tel:+84797943076">0797 943 076</a>
+</header>
+
+<main id="top">
+  <!-- ============ CLIP 15 GIÂY ============ -->
+  <section class="hero" aria-label="Clip giới thiệu Alma Skin">
+    <div class="hero-bg" aria-hidden="true"></div>
+    <div class="hero-head">
+      <p class="eyebrow">Clip giới thiệu · 15 giây</p>
+      <h1 class="shine">Alma Skin Beauty Clinic</h1>
+    </div>
+
+    <div class="player" id="player">
+      <div class="stage" id="stage">
+        <canvas class="dust" aria-hidden="true"></canvas>
+
+        <!-- Cảnh 1: Mở đầu -->
+        <article class="scene s-intro" data-fx="iris">
+          <div class="photo" style="--img:url('https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?auto=format&fit=crop&w=1800&q=80')"></div>
+          <div class="veil"></div>
+          <svg class="ornament" viewBox="0 0 400 400" aria-hidden="true">
+            <circle class="ring-a" cx="200" cy="200" r="180"/>
+            <circle class="ring-b" cx="200" cy="200" r="166"/>
+            <path class="gems" d="M200 10 L204 20 L200 30 L196 20 Z M200 370 L204 380 L200 390 L196 380 Z M10 200 L20 196 L30 200 L20 204 Z M370 200 L380 196 L390 200 L380 204 Z"/>
+          </svg>
+          <div class="copy center">
+            <div class="monogram"><span>A</span></div>
+            <p class="kicker">Phòng khám da liễu thẩm mỹ</p>
+            <h2 class="title brand-title">ALMA SKIN</h2>
+            <p class="script">Nơi làn da được yêu thương và nâng niu</p>
+          </div>
+        </article>
+
+        <!-- Cảnh 2: Chăm sóc da -->
+        <article class="scene s-care" data-fx="wipe">
+          <div class="photo" style="--img:url('https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?auto=format&fit=crop&w=1800&q=80')"></div>
+          <div class="veil left"></div>
+          <div class="copy left">
+            <span class="num">01</span>
+            <p class="kicker">Dịch vụ</p>
+            <h2 class="title">Chăm Sóc <em>Da</em></h2>
+            <span class="rule"></span>
+            <ul class="items">
+              <li>Chăm sóc da mụn chuẩn y khoa</li>
+              <li>Chăm sóc da trắng sáng</li>
+              <li>Nano Light Skin</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Cảnh 3: Công nghệ cao -->
+        <article class="scene s-tech" data-fx="wipe-r">
+          <div class="photo" style="--img:url('https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?auto=format&fit=crop&w=1800&q=80')"></div>
+          <div class="veil right"></div>
+          <div class="copy right">
+            <span class="num">02</span>
+            <p class="kicker">Dịch vụ</p>
+            <h2 class="title">Điều Trị Da <em>Công Nghệ Cao</em></h2>
+            <span class="rule"></span>
+            <ul class="chips">
+              <li>HIFU</li><li>Thermage FLX</li><li>Picosure</li><li>EMFACE</li><li>Laser CO2 Fractional</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Cảnh 4: Tiêm thẩm mỹ -->
+        <article class="scene s-inject" data-fx="rise">
+          <div class="photo" style="--img:url('https://images.unsplash.com/photo-1515377905703-c4788e51af15?auto=format&fit=crop&w=1800&q=80')"></div>
+          <div class="veil left"></div>
+          <div class="copy left">
+            <span class="num">03</span>
+            <p class="kicker">Dịch vụ</p>
+            <h2 class="title">Tiêm <em>Thẩm Mỹ</em></h2>
+            <span class="rule"></span>
+            <ul class="items">
+              <li>Botox · Filler</li>
+              <li>Mesotherapy</li>
+              <li>Căng chỉ collagen</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Cảnh 5: Bác sĩ & con số -->
+        <article class="scene s-stats" data-fx="iris">
+          <div class="photo" style="--img:url('https://images.unsplash.com/photo-1560750588-73207b1ef5b8?auto=format&fit=crop&w=1800&q=80')"></div>
+          <div class="veil full"></div>
+          <div class="copy center">
+            <p class="kicker">Alma Skin by TS.BS Trần Ngọc Ánh</p>
+            <h2 class="title small">Chuyên môn <em>tận tâm</em></h2>
+            <div class="stats">
+              <div><b data-count="40" data-prefix="~">~40</b><span>năm kinh nghiệm<br>của TS.BS sáng lập</span></div>
+              <div><b data-count="7" data-pad="2">07</b><span>bác sĩ<br>chuyên môn</span></div>
+              <div><b data-count="4" data-pad="2">04</b><span>bước phác đồ<br>cá nhân hóa</span></div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Cảnh 6: Kêu gọi -->
+        <article class="scene s-cta" data-fx="wipe">
+          <div class="photo" style="--img:url('https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=1800&q=80')"></div>
+          <div class="veil full"></div>
+          <div class="copy center">
+            <p class="script big">Da khỏe · Dáng đẹp · Tự tin tỏa sáng</p>
+            <h2 class="title">Đặt lịch <em>ngay hôm nay</em></h2>
+            <p class="hotline">Hotline <strong>0797 943 076</strong> · <strong>0938 248 852</strong></p>
+            <p class="address">70 Đường Số 2, KDC Cityland Garden Hills, P.5, Gò Vấp, TP.HCM</p>
+          </div>
+        </article>
+
+        <!-- transition helpers (driven by the GSAP timeline) -->
+        <div class="sweep sweep-x" aria-hidden="true"><i></i></div>
+        <div class="sweep sweep-y" aria-hidden="true"><i></i></div>
+        <div class="iris-ring" aria-hidden="true"></div>
+
+        <div class="frame" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        <div class="watermark" aria-hidden="true"><span class="crest">A</span> ALMA SKIN</div>
+        <button class="big-play" type="button" aria-label="Phát clip">▶</button>
+      </div>
+
+      <div class="controls">
+        <button class="ctl" id="play" type="button" aria-label="Phát clip">▶</button>
+        <div class="chapters" id="chapters" role="group" aria-label="Chương của clip"></div>
+        <span class="time" id="time">00:00 / 00:15</span>
+        <button class="ctl" id="loop" type="button" aria-pressed="true" title="Lặp lại" aria-label="Lặp lại clip">⟲</button>
+        <button class="ctl" id="full" type="button" title="Toàn màn hình" aria-label="Toàn màn hình">⛶</button>
+      </div>
+    </div>
+
+    <a class="scroll-cue" href="#celebrate"><span>Khám phá</span><i aria-hidden="true"></i></a>
+  </section>
+
+  <!-- ============ GIÁNG SINH · CHÀO ĐÓN 2027 ============ -->
+  <section class="xmas" id="celebrate" aria-labelledby="xmas-title">
+    <canvas class="fireworks" aria-hidden="true"></canvas>
+    <div class="baubles" aria-hidden="true"></div>
+    <div class="xmas-inner">
+      <div class="xmas-tree" aria-hidden="true"></div>
+      <div class="xmas-copy">
+        <p class="eyebrow">Mùa lễ hội · Alma Skin</p>
+        <p class="xmas-script">Merry Christmas</p>
+        <h2 class="xmas-title" id="xmas-title">Chào đón
+          <span class="year" aria-label="2027"><span aria-hidden="true">202</span><span class="roll" aria-hidden="true"><span class="roll-in"><span>6</span><span>7</span></span></span></span>
+        </h2>
+        <p class="xmas-wish">Cảm ơn quý khách đã tin yêu và đồng hành cùng Alma Skin suốt năm 2026. Kính chúc quý khách một mùa Giáng Sinh an lành, năm mới 2027 rạng rỡ – làn da luôn khỏe đẹp và tự tin.</p>
+        <div class="countdown" role="timer" aria-live="off" aria-label="Đếm ngược tới năm mới 2027">
+          <p class="cd-label">Đếm ngược tới năm mới 2027</p>
+          <div class="cd-grid">
+            <div><b data-cd="d">00</b><span>Ngày</span></div>
+            <div><b data-cd="h">00</b><span>Giờ</span></div>
+            <div><b data-cd="m">00</b><span>Phút</span></div>
+            <div><b data-cd="s">00</b><span>Giây</span></div>
+          </div>
+        </div>
+        <div class="xmas-actions">
+          <a class="btn btn-gold" href="tel:+84797943076">Đặt lịch làm đẹp đón Tết</a>
+          <button class="btn btn-line" type="button" data-fire>✦ Bắn pháo hoa</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ GIỚI THIỆU ============ -->
+  <section class="about" id="about">
+    <figure class="about-img" data-reveal>
+      <div class="parallax" style="--img:url('https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=1200&q=80')"></div>
+      <figcaption>
+        <b>Da khỏe – Dáng đẹp</b>
+        <span>Tự tin tỏa sáng</span>
+      </figcaption>
+    </figure>
+    <div class="about-copy">
+      <p class="eyebrow" data-reveal>Về chúng tôi</p>
+      <h2 class="h2" data-split-words>Nơi làn da được <em>yêu thương</em> và <em>nâng niu</em></h2>
+      <p data-reveal>Alma Skin là phòng khám chăm sóc da chuyên sâu tại Gò Vấp, do <strong>TS.BS Trần Ngọc Ánh</strong> – gần 40 năm kinh nghiệm, Chủ nhiệm Bộ môn Da Liễu – Giác Quan, Trường ĐH Nguyễn Tất Thành – thành lập và trực tiếp vận hành.</p>
+      <p data-reveal>Đội ngũ bác sĩ giàu kinh nghiệm, công nghệ hiện đại và phác đồ cá nhân hóa cho từng làn da – hướng đến kết quả an toàn, hiệu quả và bền vững.</p>
+      <ul class="usp">
+        <li data-reveal><span class="ico">✦</span><b>Cam kết chất lượng</b></li>
+        <li data-reveal><span class="ico">♛</span><b>Uy tín hàng đầu</b></li>
+        <li data-reveal><span class="ico">◈</span><b>Giá cả minh bạch</b><small>Không phát sinh chi phí ẩn</small></li>
+        <li data-reveal><span class="ico">❖</span><b>Tư vấn nhiệt tình</b></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============ DỊCH VỤ ============ -->
+  <section class="services" id="services">
+    <div class="sec-head">
+      <p class="eyebrow" data-reveal>Dịch vụ</p>
+      <h2 class="h2" data-split-words>Ba trụ cột <em>làm đẹp</em></h2>
+    </div>
+    <div class="cards">
+      <article class="card" data-reveal>
+        <div class="card-img" style="--img:url('https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=900&q=80')"></div>
+        <div class="card-body">
+          <span class="num">01</span>
+          <h3>Chăm Sóc Da</h3>
+          <p>Chăm sóc da mụn chuẩn y khoa, chăm sóc da trắng sáng, Nano Light Skin.</p>
+        </div>
+      </article>
+      <article class="card" data-reveal>
+        <div class="card-img" style="--img:url('https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?auto=format&fit=crop&w=900&q=80')"></div>
+        <div class="card-body">
+          <span class="num">02</span>
+          <h3>Điều Trị Da Công Nghệ Cao</h3>
+          <p>HIFU, Thermage FLX, Picosure, Fotona, EMFACE, Laser acne clear.</p>
+        </div>
+      </article>
+      <article class="card" data-reveal>
+        <div class="card-img" style="--img:url('https://images.unsplash.com/photo-1515377905703-c4788e51af15?auto=format&fit=crop&w=900&q=80')"></div>
+        <div class="card-body">
+          <span class="num">03</span>
+          <h3>Tiêm Thẩm Mỹ</h3>
+          <p>Botox, filler, mesotherapy, căng chỉ collagen.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ ĐIỀU TRỊ CHUYÊN SÂU (pin + cuộn ngang) ============ -->
+  <section class="hscroll" id="treatments" aria-label="Điều trị chuyên sâu">
+    <div class="hscroll-inner">
+      <div class="hscroll-head">
+        <p class="eyebrow">Điều trị chuyên sâu</p>
+        <h2 class="h2">Giải pháp cho <em>từng vấn đề da</em></h2>
+        <div class="hbar" aria-hidden="true"><span></span></div>
+      </div>
+      <div class="hscroll-track">
+        <article class="panel">
+          <div class="panel-bg" style="--img:url('https://images.unsplash.com/photo-1596755389378-c31d21fd1273?auto=format&fit=crop&w=1400&q=80')"></div>
+          <span class="num">I</span>
+          <h3>Trị mụn</h3>
+          <p>Mụn viêm, mụn ẩn, mụn bọc – điều trị bằng peel, ánh sáng sinh học và laser.</p>
+        </article>
+        <article class="panel">
+          <div class="panel-bg" style="--img:url('https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?auto=format&fit=crop&w=1400&q=80')"></div>
+          <span class="num">II</span>
+          <h3>Nám &amp; tàn nhang</h3>
+          <p>Công nghệ laser hiện đại giúp cải thiện sắc tố, cho làn da đều màu.</p>
+        </article>
+        <article class="panel">
+          <div class="panel-bg" style="--img:url('https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?auto=format&fit=crop&w=1400&q=80')"></div>
+          <span class="num">III</span>
+          <h3>Trẻ hóa da</h3>
+          <p>Xóa nếp nhăn, căng bóng da với RF, Ultherapy, Mesotherapy.</p>
+        </article>
+        <article class="panel">
+          <div class="panel-bg" style="--img:url('https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?auto=format&fit=crop&w=1400&q=80')"></div>
+          <span class="num">IV</span>
+          <h3>Sẹo rỗ, sẹo lõm</h3>
+          <p>Microneedling và Laser CO2 Fractional – làm đầy, làm mịn bề mặt da.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CÔNG NGHỆ (marquee) ============ -->
+  <section class="marquee" aria-label="Công nghệ sử dụng">
+    <div class="marquee-track">
+      <span>Thermage FLX</span><i>✦</i><span>HIFU</span><i>✦</i><span>Picosure</span><i>✦</i><span>Fotona</span><i>✦</i><span>Virtue RF</span><i>✦</i><span>Laser Q-Switch</span><i>✦</i><span>Ultherapy</span><i>✦</i><span>EMFACE</span><i>✦</i>
+      <span aria-hidden="true">Thermage FLX</span><i>✦</i><span aria-hidden="true">HIFU</span><i>✦</i><span aria-hidden="true">Picosure</span><i>✦</i><span aria-hidden="true">Fotona</span><i>✦</i><span aria-hidden="true">Virtue RF</span><i>✦</i><span aria-hidden="true">Laser Q-Switch</span><i>✦</i><span aria-hidden="true">Ultherapy</span><i>✦</i><span aria-hidden="true">EMFACE</span><i>✦</i>
+    </div>
+  </section>
+
+  <!-- ============ QUY TRÌNH ============ -->
+  <section class="process" id="process">
+    <div class="sec-head">
+      <p class="eyebrow" data-reveal>Quy trình</p>
+      <h2 class="h2" data-split-words>4 bước <em>chuẩn y khoa</em></h2>
+    </div>
+    <ol class="steps">
+      <li class="steps-line" aria-hidden="true"><span></span></li>
+      <li class="step"><b>01</b><h3>Thăm khám &amp; soi da</h3><p>Bác sĩ đánh giá tình trạng da bằng thiết bị soi da.</p></li>
+      <li class="step"><b>02</b><h3>Tư vấn phác đồ</h3><p>Phác đồ cá nhân hóa, minh bạch chi phí.</p></li>
+      <li class="step"><b>03</b><h3>Thực hiện liệu trình</h3><p>Bác sĩ trực tiếp thực hiện với công nghệ hiện đại.</p></li>
+      <li class="step"><b>04</b><h3>Chăm sóc tại nhà</h3><p>Hướng dẫn chăm sóc để duy trì kết quả lâu dài.</p></li>
+    </ol>
+  </section>
+
+  <!-- ============ BÁC SĨ ============ -->
+  <section class="doctors" id="doctors">
+    <div class="sec-head">
+      <p class="eyebrow" data-reveal>Đội ngũ</p>
+      <h2 class="h2" data-split-words>Bác sĩ <em>đồng hành</em></h2>
+    </div>
+    <ul class="doc-grid">
+      <li class="doc lead"><span class="seal">TA</span><small>TS.BS · Sáng lập</small><b>Trần Ngọc Ánh</b><p>Gần 40 năm kinh nghiệm</p></li>
+      <li class="doc"><span class="seal">TĐ</span><small>ThS.BS</small><b>Trần Thành Đạt</b><p>Hơn 10.000 ca thăm khám</p></li>
+      <li class="doc"><span class="seal">MN</span><small>BS.CKI</small><b>Nguyễn Thị Mỹ Ngọc</b><p>Hơn 15 năm kinh nghiệm</p></li>
+      <li class="doc"><span class="seal">AT</span><small>Bác sĩ</small><b>Trần Huỳnh Anh Thư</b><p>10 năm kinh nghiệm</p></li>
+      <li class="doc"><span class="seal">QN</span><small>BS.CKI</small><b>Tạ Nữ Quỳnh Nhu</b><p>Hơn 12.000 trường hợp</p></li>
+      <li class="doc"><span class="seal">TN</span><small>BS.CKI</small><b>Huỳnh Thị Thúy Nga</b><p>Hơn 20 năm kinh nghiệm</p></li>
+      <li class="doc"><span class="seal">NB</span><small>ThS.BS</small><b>Trình Ngô Bỉnh</b><p>Bác sĩ chuyên môn</p></li>
+    </ul>
+  </section>
+
+  <!-- ============ LIÊN HỆ ============ -->
+  <section class="contact" id="contact">
+    <div class="contact-bg" style="--img:url('https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=1800&q=80')"></div>
+    <div class="contact-box" data-reveal>
+      <span class="crest big" aria-hidden="true">A</span>
+      <p class="eyebrow">Đặt lịch hẹn</p>
+      <h2 class="h2">Nhận ngay <em>ưu đãi</em></h2>
+      <div class="contact-grid">
+        <div><small>Hotline</small><a href="tel:+84797943076">0797 943 076</a><a href="tel:+84938248852">0938 248 852</a></div>
+        <div><small>Địa chỉ</small><a href="https://maps.app.goo.gl/ymWLeQFJ99hnB5oy5" target="_blank" rel="noopener">70 Đường Số 2, KDC Cityland Garden Hills, P.5, Gò Vấp, TP.HCM</a></div>
+        <div><small>Giờ làm việc</small><span>Thứ 2 – Thứ 7: 9h30 – 18h30</span><span>Chủ nhật: 9h30 – 17h00</span></div>
+      </div>
+      <div class="contact-actions">
+        <a class="btn btn-gold" href="tel:+84797943076">Gọi đặt lịch</a>
+        <a class="btn btn-line" href="https://zalo.me/0797943076" target="_blank" rel="noopener">Chat Zalo</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <a class="brand" href="https://almaskinclinic.com/"><span class="crest" aria-hidden="true">A</span><span class="brand-text">ALMA SKIN<small>Beauty Clinic</small></span></a>
+  <p>Ảnh minh họa: <a href="https://unsplash.com" target="_blank" rel="noopener">Unsplash</a> · Hiệu ứng: GSAP · Nội dung: almaskinclinic.com</p>
+  <p class="music-credit">Nhạc nền: “We Wish You a Merry Christmas” – dân ca truyền thống, phối khí riêng cho Alma Skin.</p>
+</footer>
+
+<!-- ============ MÙA LỄ HỘI: tuyết, nhạc, thiệp chào ============ -->
+<canvas class="snow" aria-hidden="true"></canvas>
+<audio id="xmas-music" src="audio/xmas-2027.mp3" preload="auto" loop></audio>
+<button class="music-toggle" type="button" aria-pressed="false" aria-label="Bật nhạc Giáng Sinh" title="Bật / tắt nhạc">
+  <svg class="mt-note" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18.5A2.5 2.5 0 1 1 7 16V5l11-2v11.5a2.5 2.5 0 1 1-2-2.45V7.2L9 8.5v10Z"/></svg>
+  <span class="mt-bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+</button>
+<div class="greeting" role="dialog" aria-modal="true" aria-labelledby="greet-title" hidden>
+  <div class="g-card">
+    <span class="crest big" aria-hidden="true">A</span>
+    <p class="g-kicker">Alma Skin Beauty Clinic gửi tặng quý khách</p>
+    <h2 id="greet-title"><span class="g-script">Merry Christmas</span><span class="g-sub">&amp; Chào đón năm mới</span><span class="g-year">2027</span></h2>
+    <button class="btn btn-gold g-open" type="button">🎁 Mở thiệp &amp; bật nhạc</button>
+    <button class="g-skip" type="button">Xem trang, không bật nhạc</button>
+  </div>
+</div>
+</body>
+</html>
